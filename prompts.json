@@ -5,65 +5,131 @@
     "character": "a mature adult woman (25+)"
   },
   "templates": {
-    "picture": "{style}, {shot} of {character}, {archetype}, {pose}, wearing {outfit}, {place}, {light}"
+    "picture": "{style}, {shot} of {character}, {scene_archetype}, {pose}, {light}",
+    "character_sheet": "{style}, character reference sheet of {character}, {archetype}, front and side view, {outfit}, {expression}, clean neutral background"
   },
   "slots": {
     "style": [
-      "black and white manga panel, screentone shading, ink lines",
-      "detailed seinen ink style, dramatic shadows",
-      "full-colour webtoon style, clean lineart, soft gradients",
-      "90s anime cel look, film grain, muted colours",
-      "anime key visual, vivid colours, cinematic lighting",
-      "manga volume cover composition, bold pose, plain background"
+      "black and white manga panel, {screentone shading|crosshatched ink shadows}, crisp ink lines",
+      "detailed seinen ink style, dramatic shadows, {gritty|textured} brushwork",
+      "full-colour webtoon style, clean lineart, {soft gradients|cel-shaded highlights}",
+      "90s anime cel look, subtle film grain, {muted|nostalgic} colours",
+      "anime key visual, vivid colours, cinematic lighting, {painterly|high-contrast} finish",
+      "manga volume cover composition, bold typography layout, {monochrome accent|vibrant} background"
+    ],
+    "hair_color": [
+      "jet black",
+      "silver",
+      "crimson",
+      "ash blonde",
+      "deep violet",
+      "chestnut brown"
+    ],
+    "expression": [
+      "a confident smirk",
+      "a calm, unreadable gaze",
+      "a sharp, narrowed-eye glare",
+      "a warm, teasing smile",
+      "a tired, half-lidded sigh"
+    ],
+    "scene_archetype": [
+      "{modern_archetype}, wearing {modern_outfit}, in {modern_place}",
+      "{fantasy_archetype}, wearing {fantasy_outfit}, in {fantasy_place}",
+      "{idol_archetype}, wearing {idol_outfit}, in {idol_place}"
     ],
     "archetype": [
-      "a sharp-tongued tsundere with a high ponytail",
-      "a calm kuudere with long straight black hair",
-      "a teasing onee-san with wavy hair and glasses",
-      "a loud fashion-obsessed gyaru with bleached hair",
-      "a proud dark elf ranger with silver hair",
-      "a commanding demon queen with curved horns",
-      "a tired idol after a long concert"
+      "{modern_archetype}",
+      "{fantasy_archetype}",
+      "{idol_archetype}"
+    ],
+    "modern_archetype": [
+      "a sharp-tongued tsundere with a high {hair_color} ponytail and {expression}",
+      "a calm kuudere with long straight {hair_color} hair and {expression}",
+      "a teasing onee-san with wavy {hair_color} hair, {rimless|round} glasses, and {expression}",
+      "a stylish gyaru with {bleached blonde|caramel-highlighted} hair, manicured nails, and {expression}",
+      "a stoic detective with a messy {hair_color} bob and {expression}"
+    ],
+    "fantasy_archetype": [
+      "a proud dark elf ranger with long {silver|white} hair and {expression}",
+      "a commanding demon queen with curved {obsidian|crimson} horns, {hair_color} hair, and {expression}",
+      "a wandering swordswoman with {hair_color} hair tied back and a {scarred cheek|determined gaze}",
+      "an arcane alchemist with braided {hair_color} hair, glowing runes, and {expression}"
+    ],
+    "idol_archetype": [
+      "a tired pop idol after a long concert with messy {hair_color} hair and {expression}",
+      "a charismatic rock vocalist with layered {hair_color} hair and {expression}"
     ],
     "shot": [
       "close-up portrait",
       "medium shot",
+      "cowboy shot",
       "full-body shot",
       "over-the-shoulder shot",
-      "low-angle shot"
+      "dramatic low-angle shot"
     ],
     "pose": [
-      "leaning on a rooftop rail",
-      "sitting on a windowsill",
-      "walking through the rain with an umbrella",
+      "leaning on a {metal|stone} rail",
+      "sitting on a {wooden|rain-streaked} windowsill",
+      "walking through the rain with a {clear|black} umbrella",
       "looking back over her shoulder",
-      "crossing her arms with a smirk",
-      "stretching after a long day"
+      "crossing her arms with {expression}",
+      "stretching her arms after a long {day|night}",
+      "holding a {steaming coffee cup|glowing lantern|microphone}"
     ],
     "outfit": [
-      "a long black coat",
-      "a leather jacket over a red top",
-      "an elegant evening dress",
-      "an oversized hoodie",
-      "light fantasy armour",
-      "a sequined stage outfit"
+      "{modern_outfit}",
+      "{fantasy_outfit}",
+      "{idol_outfit}"
+    ],
+    "modern_outfit": [
+      "a tailored long {black|camel} trench coat",
+      "a cropped leather jacket over a {red|white} ribbed top and high-waisted jeans",
+      "an elegant {black|emerald} evening dress",
+      "an oversized {charcoal|cream} knit sweater",
+      "a sharp {pinstripe|charcoal} blazer and slacks"
+    ],
+    "fantasy_outfit": [
+      "engraved light {silver|blackened steel} fantasy armour over a dark tunic",
+      "a flowing {crimson|midnight blue} velvet cloak with gold trim",
+      "a tattered traveller's mantle with leather belts and pouches",
+      "ornate royal regalia with high collars and arcane embroidery"
+    ],
+    "idol_outfit": [
+      "a sequined {silver|magenta} stage outfit with fingerless gloves",
+      "an oversized tour hoodie thrown over stage attire",
+      "a sleek black leather performance jacket with metallic accents"
     ],
     "place": [
-      "a city rooftop at night",
-      "a neon-lit alley in the rain",
-      "a quiet library",
-      "a throne room with crimson banners",
-      "a backstage dressing room",
-      "a train platform at dusk"
+      "{modern_place}",
+      "{fantasy_place}",
+      "{idol_place}"
+    ],
+    "modern_place": [
+      "a city rooftop overlooking skyscrapers at night",
+      "a neon-lit alley slick with rain",
+      "a quiet, wood-paneled library",
+      "a dimly lit late-night diner booth",
+      "a quiet train platform at dusk"
+    ],
+    "fantasy_place": [
+      "a grand throne room hung with crimson banners",
+      "ancient moonlit ruins overgrown with ivy",
+      "a misty mountain cliffside overlooking a valley",
+      "a candlelit arcane study lined with old tomes"
+    ],
+    "idol_place": [
+      "a backstage dressing room lined with vanity lights",
+      "an empty concert stage bathed in residual haze",
+      "a quiet studio hallway after midnight"
     ],
     "light": [
       "soft window light",
-      "golden hour light",
-      "moonlight",
-      "rim light from neon signs",
-      "warm candlelight",
-      "dramatic spotlight",
-      "neon pink rim light"
+      "warm golden hour light",
+      "cool silver moonlight",
+      "rim light from {cyan|magenta} neon signs",
+      "warm flickering candlelight",
+      "dramatic overhead spotlight",
+      "soft lantern glow"
     ]
   }
 }
